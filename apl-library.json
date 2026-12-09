@@ -1,20 +1,20 @@
 {
-  "name": "environ_config",
-  "package": "environ-config",
-  "version": "1.0.0",
-  "title": "مكتبة environ_config — مكتبة environ للغة APL للغة APL",
-  "description": "مكتبة environ للغة APL. كلمات عربية للغة APL تلف حزمة environ.",
-  "entry": "environ_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "environ-config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "environ_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-environ_config"
+ "name": "environ_config",
+ "package": "environ-config",
+ "version": "1.0.0",
+ "title": "مكتبة environ_config للغة APL",
+ "description": "مكتبة environ للغة APL. كلمات عربية للغة APL تلف حزمة environ.",
+ "entry": "environ_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "environ-config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "environ_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-environ_config"
 }
